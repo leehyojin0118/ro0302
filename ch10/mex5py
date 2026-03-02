@@ -1,0 +1,13 @@
+# mex5.py
+print("실행파일 = mex5.py")
+
+from mex4 import plus
+
+value = plus(10, 20)
+print(value)
+
+# 내장변수(메인모듈)
+print(__name__)
+print(__name__)
+
+# __pycache__
