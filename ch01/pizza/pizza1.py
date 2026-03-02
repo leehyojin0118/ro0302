@@ -175,3 +175,5 @@ total_label = ttk.Label(root, text="총 결제 금액: 0원", font=("맑은 고�
 total_label.pack(pady=10)
 
 root.mainloop()
+
+#여기 있는거 누구신지
